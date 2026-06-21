@@ -75,6 +75,12 @@
   .btn-secondary { background:white; color:var(--teal); padding:14px 32px; border-radius:100px; text-decoration:none; font-weight:700; font-size:0.95rem; border:2px solid var(--teal); transition:all 0.25s; }
   .btn-secondary:hover { background:var(--teal-light); transform:translateY(-3px); }
   .hero-visual { display:flex; justify-content:center; align-items:center; position:relative; }
+  .hero-img-wrap { position:relative; width:100%; max-width:420px; }
+  .hero-img-wrap img { width:100%; border-radius:28px; box-shadow:0 24px 64px rgba(29,158,117,0.18); object-fit:cover; transition:transform 0.3s,box-shadow 0.3s; aspect-ratio:4/3; }
+  .hero-img-wrap img:hover { transform:translateY(-6px); box-shadow:0 36px 80px rgba(29,158,117,0.25); }
+  .hero-img-badge { position:absolute; background:white; border-radius:14px; padding:10px 16px; box-shadow:0 8px 24px rgba(0,0,0,0.12); font-size:0.82rem; font-weight:700; display:flex; align-items:center; gap:8px; }
+  .hib-1 { bottom:-18px; left:20px; color:var(--teal); animation:float 4s ease-in-out infinite; }
+  .hib-2 { top:-18px; right:20px; color:var(--amber-dark); animation:float 4s ease-in-out infinite; animation-delay:1.5s; }
   .hero-card { background:white; border-radius:24px; padding:2rem; box-shadow:0 20px 60px rgba(29,158,117,0.12); max-width:340px; width:100%; position:relative; transition:transform 0.3s,box-shadow 0.3s; }
   .hero-card:hover { transform:translateY(-6px); box-shadow:0 30px 80px rgba(29,158,117,0.18); }
   .hero-card-icon { width:70px; height:70px; background:var(--teal-light); border-radius:20px; display:flex; align-items:center; justify-content:center; font-size:2rem; margin-bottom:1rem; transition:transform 0.3s; }
@@ -401,16 +407,10 @@
       </div>
     </div>
     <div class="hero-visual">
-      <div class="floating-badge fb-1">🏆 Masters in OT</div>
-      <div class="floating-badge fb-2">🌿 Delhi, India</div>
-      <div class="hero-card">
-        <div class="hero-card-icon">🧩</div>
-        <h3>Sensory Integration Therapy</h3>
-        <p>Evidence-based therapy designed to help children process and respond to sensory information effectively.</p>
-        <div class="hero-stats">
-          <div class="stat-item"><div class="stat-num">6+</div><div class="stat-label">Specializations</div></div>
-          <div class="stat-item"><div class="stat-num">MOT</div><div class="stat-label">Qualification</div></div>
-        </div>
+      <div class="hero-img-wrap">
+        <div class="hero-img-badge hib-2">🏆 Masters in OT</div>
+        <img src="manjeet.jpg" alt="Manjeet Singh - Occupational Therapist">
+        <div class="hero-img-badge hib-1">🌿 Delhi, India</div>
       </div>
     </div>
   </div>
@@ -467,13 +467,17 @@
 <section class="about" id="about">
   <div class="about-inner">
     <div class="about-visual reveal">
-      <div class="about-card-main">
-        <div class="about-avatar">👩‍⚕️</div>
-        <h3>Manjeet Singh</h3>
-        <p class="role">Occupational Therapist (MOT)</p>
-        <p class="qual">A dedicated pediatric occupational therapist with a Master's degree in Occupational Therapy, bringing deep expertise in sensory integration, autism, ADHD, and child development to every session.</p>
+      <div style="position:relative;">
+        <img src="therapist.jpg" alt="Manjeet Singh - Occupational Therapist" style="width:100%;border-radius:24px;box-shadow:0 20px 60px rgba(29,158,117,0.15);object-fit:cover;aspect-ratio:4/3;transition:transform 0.3s;" onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='translateY(0)'">
+        <div style="position:absolute;bottom:-18px;right:-18px;background:var(--teal);color:white;border-radius:16px;padding:1rem 1.4rem;box-shadow:0 8px 24px rgba(29,158,117,0.3);">
+          <div style="font-size:0.72rem;opacity:0.85;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:2px;">Specialist</div>
+          <div style="font-family:'Poppins',sans-serif;font-size:1rem;font-weight:700;">Pediatric OT</div>
+        </div>
+        <div style="position:absolute;top:-18px;left:-18px;background:white;border-radius:16px;padding:1rem 1.4rem;box-shadow:0 8px 24px rgba(0,0,0,0.1);">
+          <div style="font-size:0.72rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:2px;">Based in</div>
+          <div style="font-family:'Poppins',sans-serif;font-size:1rem;font-weight:700;color:var(--amber-dark);">Delhi 📍</div>
+        </div>
       </div>
-      <div class="about-floating"><div class="label">Based in</div><div class="value">Delhi 📍</div></div>
     </div>
     <div class="about-text reveal">
       <span class="section-tag">About the Therapist</span>
